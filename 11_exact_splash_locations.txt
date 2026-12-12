@@ -1,0 +1,13 @@
+
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\asm\Bhk.dart:9:
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\asm\Bhk.dart:10:  static late final List<uGa<dynamic>> xid; // offset: 0x13d8
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\asm\Bhk.dart:11:
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\asm\Bhk.dart:12:  [closure] static ZVa <anonymous closure>(dynamic) {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\asm\Bhk.dart:13:    // ** addr: 0x71aa98, size: -0x1
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\asm\Bhk.dart:14:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\asm\Bhk.dart:15:  [closure] static mTa <anonymous closure>(dynamic) {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\asm\Bhk.dart:16:    // ** addr: 0x71aa8c, size: -0x1
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\asm\Bhk.dart:17:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\asm\Bhk.dart:18:  [closure] static VRa <anonymous closure>(dynamic) {
+
+
