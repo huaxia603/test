@@ -1,0 +1,171 @@
+
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16210:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16211:[pp+0x13b88] FunctionType: (dynamic this) => yIa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16212:[pp+0x13b90] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16213:[pp+0x13b98] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16214:[pp+0x13ba0] String: "api_address"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16215:[pp+0x13ba8] TypeArguments: <iPa>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16216:[pp+0x13bb0] TypeArguments: <oPa>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16217:[pp+0x13bb8] String: "announInfo"
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16218:[pp+0x13bc0] String: "announAdList"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16219:[pp+0x13bc8] AnonymousClosure: (0x96c234), of [yHk] YVa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16220:[pp+0x13bd0] AnonymousClosure: (0x710cdc), of [yHk] YVa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16221:[pp+0x13bd8] String: "sourceInfo"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16222:[pp+0x13be0] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16223:[pp+0x13be8] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16224:[pp+0x13bf0] AnonymousClosure: (0x711158), in [yHk] YVa::<anonymous closure> (0x96c234)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16225:[pp+0x13bf8] TypeArguments: <pPa>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16226:[pp+0x13c00] String: "VID"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16227:[pp+0x13c08] String: "IMAGE"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16228:[pp+0x13c10] AnonymousClosure: (0x583e18), in [yHk] YVa::<anonymous closure> (0x96c234)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16229:[pp+0x13c18] AnonymousClosure: (0x96db3c), in [yHk] YVa::<anonymous closure> (0x96c234)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16230:[pp+0x13c20] AnonymousClosure: (0x583e18), in [yHk] YVa::<anonymous closure> (0x96c234)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16383:[pp+0x140e0] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16384:[pp+0x140e8] String: "weight"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16385:[pp+0x140f0] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16386:[pp+0x140f8] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16387:[pp+0x14100] AnonymousClosure: static (0x710db0), of [eIk] 
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16388:[pp+0x14108] AnonymousClosure: (0x710f38), of [yHk] YVa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16389:[pp+0x14110] AnonymousClosure: (0x710e78), of [yHk] YVa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16390:[pp+0x14118] AnonymousClosure: (0x583e18), in [yHk] YVa::<anonymous closure> (0x96c234)
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16391:[pp+0x14120] String: "AdsImage"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16392:[pp+0x14128] String: "GROUP"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16393:[pp+0x14130] Field <COa.lmh>: static late (offset: 0x13a8)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16394:[pp+0x14138] String: "BUSINESS"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16395:[pp+0x14140] Field <COa.mmh>: static late (offset: 0x13ac)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16396:[pp+0x14148] String: "GUIDE"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16397:[pp+0x14150] String: "PROXYRULE"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16398:[pp+0x14158] String: "FAQ"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16399:[pp+0x14160] String: "ACT"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16400:[pp+0x14168] String: "LAND"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16401:[pp+0x14170] String: "AppStore"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16402:[pp+0x14178] String: "CUST"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16403:[pp+0x14180] String: "PLAYCONFIG"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16472:[pp+0x143a0] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16473:[pp+0x143a8] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16474:[pp+0x143b0] String: "dataBuriedPoint"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16475:[pp+0x143b8] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16476:[pp+0x143c0] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16477:[pp+0x143c8] String: "waliWorldCupSwitch"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16478:[pp+0x143d0] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16479:[pp+0x143d8] String: ""
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16480:[pp+0x143e0] String: "randomBanner"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16481:[pp+0x143e8] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16482:[pp+0x143f0] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16483:[pp+0x143f8] String: "active_2023_url"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16484:[pp+0x14400] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16485:[pp+0x14408] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16486:[pp+0x14410] String: "vipDailyDownload"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16487:[pp+0x14418] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16488:[pp+0x14420] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16489:[pp+0x14428] String: "adsTimeLongVideo"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16490:[pp+0x14430] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16491:[pp+0x14438] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16492:[pp+0x14440] String: "aiUndressPrice"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16580:[pp+0x14710] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16581:[pp+0x14718] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16582:[pp+0x14720] AnonymousClosure: static (0x503dd8), of [jDk] kPa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16583:[pp+0x14728] TypeArguments: <lPa>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16584:[pp+0x14730] String: "announList"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16585:[pp+0x14738] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16586:[pp+0x14740] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16587:[pp+0x14748] AnonymousClosure: static (0x503d88), of [jDk] kPa
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16588:[pp+0x14750] String: "adsInfoList"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16589:[pp+0x14758] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16590:[pp+0x14760] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16591:[pp+0x14768] AnonymousClosure: static (0x503d38), of [jDk] kPa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16592:[pp+0x14770] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16593:[pp+0x14778] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16594:[pp+0x14780] AnonymousClosure: static (0x503ce8), of [jDk] kPa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16595:[pp+0x14788] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16596:[pp+0x14790] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16597:[pp+0x14798] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16598:[pp+0x147a0] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16599:[pp+0x147a8] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16600:[pp+0x147b0] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16868:[pp+0x14e58] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16869:[pp+0x14e60] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16870:[pp+0x14e68] String: "activeValue"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16871:[pp+0x14e70] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16872:[pp+0x14e78] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16873:[pp+0x14e80] String: "officialCert"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16874:[pp+0x14e88] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16875:[pp+0x14e90] String: ""
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16876:[pp+0x14e98] String: "rewarded"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16877:[pp+0x14ea0] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16878:[pp+0x14ea8] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16879:[pp+0x14eb0] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16880:[pp+0x14eb8] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16881:[pp+0x14ec0] String: "worksTotal"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16882:[pp+0x14ec8] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16883:[pp+0x14ed0] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16884:[pp+0x14ed8] String: "txDiscount"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16885:[pp+0x14ee0] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16886:[pp+0x14ee8] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16887:[pp+0x14ef0] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16888:[pp+0x14ef8] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:17543:[pp+0x16038] String: "to_index"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:17544:[pp+0x16040] String: "yy_center"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:17545:[pp+0x16048] String: "操作过于频繁!"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:17546:[pp+0x16050] Field <::.NMe>: static late (offset: 0x1418)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:17547:[pp+0x16058] String: "mid"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:17548:[pp+0x16060] AnonymousClosure: (0x4d3558), of [YGk] _PWa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:17549:[pp+0x16068] String: "/active/task/receive"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:17550:[pp+0x16070] AnonymousClosure: (0x4d3558), of [YGk] _PWa
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:17551:[pp+0x16078] String: "/ads/click"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:17552:[pp+0x16080] Obj!kjb@4f6ea1 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:17553:  Super!_Enum : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:17554:    off_8: int(0x3),
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:17555:    off_10: "externalApplication"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:17556:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:17557:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:17558:[pp+0x16088] Obj!kjb@4f6e81 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:17559:  Super!_Enum : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:17560:    off_8: int(0x0),
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:17561:    off_10: "platformDefault"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:17562:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:17563:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23916:[pp+0x1cbe0] String: ", superUser: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23917:[pp+0x1cbe8] String: ", activeValue: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23918:[pp+0x1cbf0] String: ", officialCert: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23919:[pp+0x1cbf8] String: ", background: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23920:[pp+0x1cc00] String: ", level: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23921:[pp+0x1cc08] String: ", current: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23922:[pp+0x1cc10] String: ", limit: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23923:[pp+0x1cc18] String: ", loginType: "
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23924:[pp+0x1cc20] String: ", rewarded: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23925:[pp+0x1cc28] String: ", goldVideoFreeExpire: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23926:[pp+0x1cc30] String: ", louFengUnlockTimes: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23927:[pp+0x1cc38] String: ", louFengDiscount: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23928:[pp+0x1cc40] String: ", appStoreCode: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23929:[pp+0x1cc48] String: ", lfCheatGuide: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23930:[pp+0x1cc50] String: ", goldVideoCoupon: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23931:[pp+0x1cc58] String: ", videoDiscountExpiration: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23932:[pp+0x1cc60] String: ", videoFreeExpiration: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23933:[pp+0x1cc68] String: ", payVidDiscount: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23934:[pp+0x1cc70] String: ", happinessPlazaCount: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23935:[pp+0x1cc78] String: ", loufengBookDiscount: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23936:[pp+0x1cc80] String: ", worksTotal: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:70064:[pp+0x3dec0] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:70065:[pp+0x3dec8] AnonymousClosure: (0x512400), of [YGk] _PWa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:70066:[pp+0x3ded0] TypeArguments: <WOa>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:70067:[pp+0x3ded8] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:70068:[pp+0x3dee0] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:70069:[pp+0x3dee8] String: "Day"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:70070:[pp+0x3def0] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:70071:[pp+0x3def8] String: ""
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:70072:[pp+0x3df00] String: "ExtraReward"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:70073:[pp+0x3df08] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:70074:[pp+0x3df10] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:70075:[pp+0x3df18] String: "Points"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:70076:[pp+0x3df20] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:70077:[pp+0x3df28] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:70078:[pp+0x3df30] TypeArguments: <XOa>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:70079:[pp+0x3df38] AnonymousClosure: (0x4d3558), of [YGk] _PWa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:70080:[pp+0x3df40] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:70081:[pp+0x3df48] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:70082:[pp+0x3df50] String: "pointsEarned"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:70083:[pp+0x3df58] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:70084:[pp+0x3df60] String: ""
+
+

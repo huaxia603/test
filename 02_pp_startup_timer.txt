@@ -1,0 +1,1058 @@
+
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13:[pp+0x68] String: "`flutter_player_android` threw an error: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:14:[pp+0x70] String: "`image_picker_android` threw an error: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:15:[pp+0x78] String: "`path_provider_android` threw an error: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16:[pp+0x80] String: "`shared_preferences_android` threw an error: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:17:[pp+0x88] String: "`sqflite_android` threw an error: "
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:18:[pp+0x90] String: "`url_launcher_android` threw an error: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19:[pp+0x98] String: "`video_player_android` threw an error: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:20:[pp+0xa0] Field <XK._PMf@646265862>: static late final (offset: 0xb28)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:21:[pp+0xa8] Field <bM._QMf@758304592>: static late final (offset: 0xb2c)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:22:[pp+0xb0] Obj!Object@44ff81
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23:[pp+0xb8] String: "`const Object()` cannot be used as the token."
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24:[pp+0xc0] String: "Platform interfaces must not be implemented with `implements`"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:25:[pp+0xc8] String: "object"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:26:[pp+0xd0] Stub: OptimizedIdenticalWithNumberCheck (0x2932ac)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:27:[pp+0xd8] Field <Expando._Tyb@0150898>: static late final (offset: 0x324)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:28:[pp+0xe0] String: "Cannot be a string, number, boolean, record, null, Pointer, Struct or Union"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:302:[pp+0x7d0] String: " not in range 2..36"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:303:[pp+0x7d8] String: "Invalid number"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:304:[pp+0x7e0] String: "Invalid radix-"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:305:[pp+0x7e8] String: " number"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:306:[pp+0x7f0] List<int>(70) [0x1e, 0x40000000, 0x12, 0x17179149, 0xf, 0x40000000, 0xc, 0xe8d4a51, 0xb, 0x159fd800, 0xa, 0x10d63af1, 0xa, 0x40000000, 0x9, 0x17179149, 0x9, 0x3b9aca00, 0x8, 0xcc6db61, 0x8, 0x19a10000, 0x8, 0x309f1021, 0x7, 0x64
+87b80, 0x7, 0xa2f1b6f, 0x7, 0x10000000, 0x7, 0x18754571, 0x7, 0x247dbc80, 0x7, 0x3547667b, 0x6, 0x3d09000, 0x6, 0x51cafe9, 0x6, 0x6c20a40, 0x6, 0x8d2d931, 0x6, 0xb640000, 0x6, 0xe8d4a51, 0x6, 0x1269ae40, 0x6, 0x17179149, 0x6, 0x1cb91000, 0x6, 0x23744899, 0x6, 0x2b73a840, 0x6, 0x34e63b41, 0x6, 0x4000
+0000, 0x5, 0x25528a1, 0x5, 0x2b54a20, 0x5, 0x3216b93, 0x5, 0x39aa400]
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:307:[pp+0x7f8] List<int>(140) [0x1ffffffff, -0x200000000, 0x3fffffff, 0, 0x58b040ea4, -0x58b040ea4, 0x2d0ef3b, 0x2d0ef3c, 0x1ffffffff, -0x200000000, 0x3fffffff, 0, 0x8cbccc096, -0x8cbccc096, 0xdedb489, 0xdedb48a, 0x5eb537522, -0x5eb537522, 0xb
+0d4fff, 0xb0d5000, 0x79a357391, -0x79a357391, 0xc495a7e, 0xc495a7f, 0x1ffffffff, -0x200000000, 0x3fffffff, 0, 0x58b040ea4, -0x58b040ea4, 0x2d0ef3b, 0x2d0ef3c, 0x225c17d04, -0x225c17d04, 0x32f2d7ff, 0x32f2d800, 0xa04a6c518, -0xa04a6c518, 0x1a3c9e7, 0x1a3c9e8, 0x4fe8e6ad5, -0x4fe8e6ad5, 0x30affff, 0x3
+0b0000, 0x2a1f158bf, -0x2a1f158bf, 0x1bb69f60, 0x1bb69f61, 0x145f3b3bb0, -0x145f3b3bb0, 0x33497ff, 0x3349800, 0xc9197a2b3, -0xc9197a2b3, 0x43a9362, 0x43a9363, 0x7ffffffff, -0x800000000, 0xfffffff, 0, 0x53bc2daf5, -0x53bc2daf5, 0x100050da, 0x100050db, 0x381f89143, -0x381f89143, 0x1f532a7f, 0x1f532a80
+, 0x267071285, -0x267071285, 0x2561c18, 0x2561c19, 0x218def416b, -0x218def416b, 0x343cfff, 0x343d000, 0x1909f102c7, -0x1909f102c7, 0x1fa6fe0, 0x1fa6fe1, 0x12f0cb4ca1, -0x12f0cb4ca1, 0x42c8dbf, 0x42c8dc0, 0xe81aa6ffb, -0xe81aa6ffb, 0x18ecdf4, 0x18ecdf5, 0xb3cc0705f, -0xb3cc0705f, 0x5e3ffff, 0x5e40000
+, 0x8cbccc096, -0x8cbccc096, 0xdedb489, 0xdedb48a, 0x6f3a14e59, -0x6f3a14e59, 0xfeaebbf, 0xfeaebc0, 0x58b040ea4, -0x58b040ea4, 0x2d0ef3b, 0x2d0ef3c, 0x474d4f50e, -0x474d4f50e, 0x11911fff, 0x11912000, 0x39c3bd9d4, -0x39c3bd9d4, 0x1ae7304b, 0x1ae7304c, 0x2f21f8a22, -0x2f21f8a22, 0x231277f, 0x2312780, 
+0x26b70cb40, -0x26b70cb40, 0x1e04a4bf, 0x1e04a4c0, 0x1ffffffff, -0x200000000, 0x3fffffff, 0, 0x36df890826, -0x36df890826, 0xedf019, 0xedf01a, 0x2f43b7c97a, -0x2f43b7c97a, 0x1878cbf, 0x1878cc0, 0x28e32d909e, -0x28e32d909e, 0x305eb45, 0x305eb46, 0x2383f4becf, -0x2383f4becf, 0x3d63ff, 0x3d6400]
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:308:[pp+0x800] String: "Positive input exceeds the limit of integer"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:309:[pp+0x808] String: "Negative input exceeds the limit of integer"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:310:[pp+0x810] String: "Cnb"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:311:[pp+0x818] Type: List<int>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:312:[pp+0x820] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:313:[pp+0x828] String: "Knb"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:314:[pp+0x830] Obj!ag@4f5e51 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:315:  off_c: true
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:316:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:317:[pp+0x838] Obj!ag@4f5e61 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:370:[pp+0x9d0] String: "function result"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:371:[pp+0x9d8] NativeFn: [no name] at 0x7ff74b61f2f0
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:372:[pp+0x9e0] Stub: CallBootstrapNative (0x293fec)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:373:[pp+0x9e8] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:374:[pp+0x9f0] String: "function result"
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:375:[pp+0x9f8] String: "skipCount"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:376:[pp+0xa00] String: "Too few elements"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:377:[pp+0xa08] TypeArguments: <String, _RE>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:378:[pp+0xa10] Type: XH
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:379:[pp+0xa18] List(7) [0, 0x2, 0x1, 0x1, "Qpc", 0x1, Null]
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:380:[pp+0xa20] String: "Jpc"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:381:[pp+0xa28] String: "Qpc"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:382:[pp+0xa30] String: "WQc"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:383:[pp+0xa38] String: "XQc"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:384:[pp+0xa40] String: "YQc"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:385:[pp+0xa48] String: "aRc"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1141:[pp+0x1dd0] AnonymousClosure: (0x8d1024), in [dart:async] _Future::timeout (0x298424)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1142:[pp+0x1dd8] AnonymousClosure: (0x8d0fb4), in [dart:async] _Future::timeout (0x298424)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1143:[pp+0x1de0] AnonymousClosure: (0x8cec04), in [dart:async] _Future::timeout (0x298424)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1144:[pp+0x1de8] Field <_Xh@1026248._JCb@1026248>: static late final (offset: 0x330)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1145:[pp+0x1df0] Field <vb.YNb>: static late (offset: 0x398)
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1146:[pp+0x1df8] String: "Timer"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1147:[pp+0x1e00] Closure: (dynamic) => void from Function '_handleMessage@1026248': static. (0x1440ac9b04c)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1148:[pp+0x1e08] Field <vb.ZNb>: static late (offset: 0x39c)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1149:[pp+0x1e10] Field <_Xh@1026248._LCb@1026248>: static late (offset: 0x338)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1150:[pp+0x1e18] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1151:[pp+0x1e20] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1152:[pp+0x1e28] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1153:[pp+0x1e30] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1154:[pp+0x1e38] Field <_Xh@1026248._ICb@1026248>: static late final (offset: 0x32c)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1155:[pp+0x1e40] TypeArguments: <_Xh>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1156:[pp+0x1e48] NativeFn: [no name] at 0x7ff74b61f2f0
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1457:[pp+0x2600] String: "dart:async"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1458:[pp+0x2608] String: "package:stack_trace"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1459:[pp+0x2610] String: "class _AssertionError"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1460:[pp+0x2618] String: "class _FakeAsync"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1461:[pp+0x2620] String: "class _FrameCallbackEntry"
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1462:[pp+0x2628] String: "class _Timer"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1463:[pp+0x2630] String: "class _RawReceivePortImpl"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1464:[pp+0x2638] TypeArguments: <String, int>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1465:[pp+0x2640] String: "class "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1466:[pp+0x2648] String: ":"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1467:[pp+0x2650] AnonymousClosure: static (0x2b1118), of [rik] GT
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1468:[pp+0x2658] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1469:[pp+0x2660] String: "value"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1470:[pp+0x2668] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1471:[pp+0x2670] String: "value"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1472:[pp+0x2678] AnonymousClosure: static (0x2b1118), of [rik] GT
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1752:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1753:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1754:[pp+0x2d48] Obj!Psa@4fa311 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1755:  Super!_Enum : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1756:    off_8: int(0x2),
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1757:    off_10: "skipRemainingHandlers"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1758:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1759:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1760:[pp+0x2d50] Obj!Psa@4fa2f1 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1761:  Super!_Enum : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1762:    off_8: int(0x1),
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1763:    off_10: "ignored"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1764:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1765:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1766:[pp+0x2d58] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:1767:[pp+0x2d60] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:3973:[pp+0x4fd8] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:3974:[pp+0x4fe0] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:3975:[pp+0x4fe8] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:3976:[pp+0x4ff0] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:3977:[pp+0x4ff8] Null
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:3978:[pp+0x5000] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:3979:[pp+0x5008] String: "TextInputClient.updateEditingState"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:3980:[pp+0x5010] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:3981:[pp+0x5018] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:3982:[pp+0x5020] String: "TextInputClient.updateEditingStateWithDeltas"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:3983:[pp+0x5028] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:3984:[pp+0x5030] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:3985:[pp+0x5038] TypeArguments: <poa>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:3986:[pp+0x5040] String: "deltas"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:3987:[pp+0x5048] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:3988:[pp+0x5050] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4185:    off_10: "horizontal"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4186:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4187:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4188:[pp+0x5490] String: "Paragraph::height"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4189:[pp+0x5498] IMM: 0x0
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4190:[pp+0x54a0] Obj!yH@5000a1 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4191:  Super!_Enum : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4192:    off_8: int(0x0),
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4193:    off_10: "left"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4194:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4195:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4196:[pp+0x54a8] Obj!MH@4e2391 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4197:  off_8: double(inf)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4198:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4199:[pp+0x54b0] String: "Paragraph::layout"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4200:[pp+0x54b8] IMM: 0x0
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4321:  Super!_Enum : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4322:    off_8: int(0x4),
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4323:    off_10: "start"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4324:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4325:}
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4326:[pp+0x5730] Obj!yH@5000e1 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4327:  Super!_Enum : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4328:    off_8: int(0x3),
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4329:    off_10: "justify"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4330:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4331:}
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4332:[pp+0x5738] Obj!yH@5000c1 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4333:  Super!_Enum : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4334:    off_8: int(0x5),
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4335:    off_10: "end"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4336:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4337:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4338:[pp+0x5740] Type: bw
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4339:[pp+0x5748] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4340:[pp+0x5750] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4341:[pp+0x5758] List(9) [0, 0x3, 0x2, 0x1, "PGc", 0x1, "ntc", 0x2, Null]
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:4342:[pp+0x5760] String: "PGc"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5519:[pp+0x67d8] IMM: double(50) from 0x4049000000000000
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5520:[pp+0x67e0] IMM: double(63.66197723675813) from 0x404fd4bbab8b494c
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5521:[pp+0x67e8] IMM: double(0.1) from 0x3fb999999999999a
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5522:[pp+0x67f0] IMM: double(0.69) from 0x3fe6147ae147ae14
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5523:[pp+0x67f8] IMM: double(0.6549999999999999) from 0x3fe4f5c28f5c28f5
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5524:[pp+0x6800] IMM: double(42) from 0x4045000000000000
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5525:[pp+0x6808] IMM: double(92) from 0x4057000000000000
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5526:[pp+0x6810] IMM: double(0.2777777777777778) from 0x3fd1c71c71c71c72
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5527:[pp+0x6818] IMM: double(1.0250597119338924) from 0x3ff066a503334082
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5528:[pp+0x6820] IMM: double(0.9837978481337839) from 0x3fef7b459ff3834a
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5529:[pp+0x6828] IMM: double(0.9218550445387449) from 0x3fed7fd6267e49ff
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5530:[pp+0x6830] IMM: double(1.48) from 0x3ff7ae147ae147ae
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5531:[pp+0x6838] IMM: double(0.2) from 0x3fc999999999999a
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5532:[pp+0x6840] IMM: double(0.725) from 0x3fe7333333333333
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5533:[pp+0x6848] IMM: double(97.555292473) from 0x40586389e970cfff
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5534:[pp+0x6850] IMM: double(101.64689848600003) from 0x40596966c8e84cee
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5554:[pp+0x68f0] IMM: double(460) from 0x407cc00000000000
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5555:[pp+0x68f8] IMM: double(451) from 0x407c300000000000
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5556:[pp+0x6900] IMM: double(288) from 0x4072000000000000
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5557:[pp+0x6908] IMM: double(1403) from 0x4095ec0000000000
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5558:[pp+0x6910] IMM: double(891) from 0x408bd80000000000
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5559:[pp+0x6918] IMM: double(261) from 0x4070500000000000
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5560:[pp+0x6920] IMM: double(220) from 0x406b800000000000
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5561:[pp+0x6928] IMM: double(6300) from 0x40b89c0000000000
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5562:[pp+0x6930] IMM: double(2.380952380952381) from 0x40030c30c30c30c3
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5563:[pp+0x6938] List<List<double>>(3) [List<double>(3) [1373.2198709594231, -1100.4251190754821, -7.278681089101213], List<double>(3) [-271.815969077903, 559.6580465940733, -32.46047482791194], List<double>(3) [1.9622899599665666, -57.1738145
+38844006, 308.7233197812385]]
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5564:[pp+0x6940] IMM: double(0.002) from 0x3f60624dd2f1a9fc
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5565:[pp+0x6948] IMM: double(100.01) from 0x405900a3d70a3d71
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5566:[pp+0x6950] Obj!TXa@4f7901 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5567:  Super!_Enum : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5568:    off_8: int(0x2),
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5569:    off_10: "nearer"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5588:  Super!_Enum : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5589:    off_8: int(0x2),
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5590:    off_10: "tonalSpot"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5591:  },
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5592:  off_14: "tonal spot",
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5593:  off_18: "Pastel tokens, low chroma palettes (32).\nDefault Material You theme at 2021 launch."
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5594:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5595:[pp+0x6988] Field <WXa._nAg@1055004467>: late (offset: 0x8)
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5596:[pp+0x6990] IMM: double(84) from 0x4055000000000000
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5597:[pp+0x6998] IMM: double(200) from 0x4069000000000000
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5598:[pp+0x69a0] TypeArguments: <int, double>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5599:[pp+0x69a8] IMM: double(0.01) from 0x3f847ae147ae147b
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5600:[pp+0x69b0] AnonymousClosure: (0x3016d4), of [SIk] aYa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5601:[pp+0x69b8] Field <WXa._oAg@1055004467>: late (offset: 0xc)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5602:[pp+0x69c0] AnonymousClosure: static (0x301bc8), in [KIk] RXa::wyf (0x30175c)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5603:[pp+0x69c8] AnonymousClosure: static (0x301b5c), in [KIk] RXa::wyf (0x30175c)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5604:[pp+0x69d0] String: "surface_variant"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5605:[pp+0x69d8] List(7) [0, 0x5, 0x1, 0x4, "Ezg", 0x4, Null]
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:5606:[pp+0x69e0] IMM: double(90) from 0x4056800000000000
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7800:  "KanjiMode": Obj!sx@4ea5b1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7801:  "Katakana": Obj!sx@4ea5a1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7802:  "Key11": Obj!sx@4e9861,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7803:  "Key12": Obj!sx@4e9851,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7804:  "LastNumberRedial": Obj!sx@4e9a51,
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7805:  "LaunchApplication1": Obj!sx@4ea211,
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7806:  "LaunchApplication2": Obj!sx@4ea261,
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7807:  "LaunchAssistant": Obj!sx@4ea191,
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7808:  "LaunchCalendar": Obj!sx@4ea251,
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7809:  "LaunchContacts": Obj!sx@4ea1b1,
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7810:  "LaunchControlPanel": Obj!sx@4ea181,
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7811:  "LaunchMail": Obj!sx@4ea241,
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7812:  "LaunchMediaPlayer": Obj!sx@4ea231,
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7813:  "LaunchMusicPlayer": Obj!sx@4ea221,
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7814:  "LaunchPhone": Obj!sx@4ea1a1,
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7815:  "LaunchScreenSaver": Obj!sx@4ea201,
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7816:  "LaunchSpreadsheet": Obj!sx@4ea1f1,
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7817:  "LaunchWebBrowser": Obj!sx@4ea1e1,
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7818:  "LaunchWebCam": Obj!sx@4ea1d1,
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7819:  "LaunchWordProcessor": Obj!sx@4ea1c1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7820:  "Link": Obj!sx@4e9ea1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7821:  "ListProgram": Obj!sx@4e9e91,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7822:  "LiveContent": Obj!sx@4e9e81,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7823:  "Lock": Obj!sx@4e9e71,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7824:  "LogOff": Obj!sx@4ea7a1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7825:  "MailForward": Obj!sx@4ea351,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7826:  "MailReply": Obj!sx@4ea341,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7827:  "MailSend": Obj!sx@4ea331,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7828:  "MannerMode": Obj!sx@4e9a31,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7829:  "MediaApps": Obj!sx@4e9e61,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7834:  "MediaPause": Obj!sx@4e9e31,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7835:  "MediaPlay": Obj!sx@4e9e21,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7836:  "MediaPlayPause": Obj!sx@4ea321,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7837:  "MediaRecord": Obj!sx@4e9e11,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7838:  "MediaRewind": Obj!sx@4e9e01,
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7839:  "MediaSkip": Obj!sx@4e9df1,
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7840:  "MediaSkipBackward": Obj!sx@4e9c01,
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7841:  "MediaSkipForward": Obj!sx@4e9bf1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7842:  "MediaStepBackward": Obj!sx@4e9be1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7843:  "MediaStepForward": Obj!sx@4e9bd1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7844:  "MediaStop": Obj!sx@4ea311,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7845:  "MediaTopMenu": Obj!sx@4e9bc1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7846:  "MediaTrackNext": Obj!sx@4ea301,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7847:  "MediaTrackPrevious": Obj!sx@4ea2f1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7848:  "MicrophoneToggle": Obj!sx@4e9b21,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7849:  "MicrophoneVolumeDown": Obj!sx@4e9b11,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7850:  "MicrophoneVolumeMute": Obj!sx@4e9af1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7851:  "MicrophoneVolumeUp": Obj!sx@4e9b01,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7943:  "TVSatelliteBS": Obj!sx@4e98c1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7944:  "TVSatelliteCS": Obj!sx@4e98b1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7945:  "TVSatelliteToggle": Obj!sx@4e98a1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7946:  "TVTerrestrialAnalog": Obj!sx@4e9891,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7947:  "TVTerrestrialDigital": Obj!sx@4e9881,
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7948:  "TVTimer": Obj!sx@4e9871,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7949:  "Tab": Obj!sx@4eaab1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7950:  "Teletext": Obj!sx@4e9c91,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7951:  "Undo": Obj!sx@4ea8d1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7952:  "Unidentified": Obj!sx@4eaad1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7953:  "VideoModeNext": Obj!sx@4e9c51,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7954:  "VoiceDial": Obj!sx@4e9a21,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7955:  "WakeUp": Obj!sx@4ea741,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7956:  "Wink": Obj!sx@4e9c41,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7957:  "Zenkaku": Obj!sx@4ea581,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:7958:  "ZenkakuHankaku": Obj!sx@4ea571,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:8109:  "Lang1": Obj!Dma@4e8861,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:8110:  "Lang2": Obj!Dma@4e8851,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:8111:  "Lang3": Obj!Dma@4e8841,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:8112:  "Lang4": Obj!Dma@4e8831,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:8113:  "Lang5": Obj!Dma@4e8821,
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:8114:  "LaunchApp1": Obj!Dma@4e8491,
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:8115:  "LaunchApp2": Obj!Dma@4e84a1,
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:8116:  "LaunchAssistant": Obj!Dma@4e83e1,
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:8117:  "LaunchControlPanel": Obj!Dma@4e8451,
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:8118:  "LaunchMail": Obj!Dma@4e84d1,
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:8119:  "LaunchScreenSaver": Obj!Dma@4e8401,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:8120:  "MailForward": Obj!Dma@4e82d1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:8121:  "MailReply": Obj!Dma@4e82e1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:8122:  "MailSend": Obj!Dma@4e82c1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:8123:  "MediaFastForward": Obj!Dma@4e8591,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:8124:  "MediaPause": Obj!Dma@4e85b1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:8125:  "MediaPlay": Obj!Dma@4e85c1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:8126:  "MediaPlayPause": Obj!Dma@4e8531,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:8127:  "MediaRecord": Obj!Dma@4e85a1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:8128:  "MediaRewind": Obj!Dma@4e8581,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:8129:  "MediaSelect": Obj!Dma@4e8501,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10163:[pp+0x9ab8] SubtypeTestCache
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10164:[pp+0x9ac0] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10165:[pp+0x9ac8] String: "value"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10166:[pp+0x9ad0] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10167:[pp+0x9ad8] String: "value"
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10168:[pp+0x9ae0] String: "skipCount + length"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10169:[pp+0x9ae8] List(5) [0, 0x5, 0x2, 0x5, Null]
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10170:[pp+0x9af0] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10171:[pp+0x9af8] String: "value"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10172:[pp+0x9b00] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10173:[pp+0x9b08] String: "value"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10174:[pp+0x9b10] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10175:[pp+0x9b18] String: "ll"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10176:[pp+0x9b20] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10177:[pp+0x9b28] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10178:[pp+0x9b30] SubtypeTestCache
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10497:[pp+0xa528] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10498:[pp+0xa530] Type: Function?
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10499:[pp+0xa538] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10500:[pp+0xa540] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10501:[pp+0xa548] List(11) [0, 0x5, 0x3, 0x2, "ADb", 0x4, "tAb", 0x2, "zDb", 0x3, Null]
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10502:[pp+0xa550] String: "Timer interface not supported."
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10503:[pp+0xa558] AnonymousClosure: static (0x2c1ee8), of [dart:async] U
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10504:[pp+0xa560] Closure: (String) => void from Function '_Sqb@5048458': static. (0x1440b1f5b4c)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10505:[pp+0xa568] Obj!_Fc@4f5f71 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10506:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10507:[pp+0xa570] Field <_Bc@5048458._QIb@5048458>: static late final (offset: 0x368)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10508:[pp+0xa578] Obj!_yc<<Y0>(dynamic this, V, Cc, V, (dynamic this) => Y0) => Y0>@4f6101 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10509:  off_c_Obj!_Bc@4f5fb1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10510:  off_10: Closure: <Y0>(V?, Cc?, V, () => Y0) => Y0 from Function '_OLb@5048458': static. (0x1440ac8a608)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10511:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:10512:[pp+0xa580] Obj!_yc<<Y0, Y1>(dynamic this, V, Cc, V, (dynamic this, Y1) => Y0, Y1) => Y0>@4f60e1 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:11202:[pp+0xb9c8] String: "Variant."
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:11203:[pp+0xb9d0] String: "TabAlignment."
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:11204:[pp+0xb9d8] String: "SnackBarBehavior."
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:11205:[pp+0xb9e0] String: "CupertinoUserInterfaceLevelData."
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:11206:[pp+0xb9e8] Type: iS
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:11207:[pp+0xb9f0] IMM: 0x1500000000
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:11208:[pp+0xb9f8] Map<int, sx>(171) {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:11209:  0xa5: Obj!sx@4e9791,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:11210:  0xfd06: Obj!sx@4ea921,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:11211:  0xfd0e: Obj!sx@4ea8a1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:11212:  0xfd15: Obj!sx@4ea951,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:11213:  0xfd16: Obj!sx@4e9e21,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:11214:  0xfd1b: Obj!sx@4ea911,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:11215:  0xfd1d: Obj!sx@4ea771,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:11216:  0xfd1e: Obj!sx@4eaaa1,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:11217:  0xfe03: Obj!sx@4eaa61,
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12389:  off_50_Obj!foa@4e8211
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12390:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12391:[pp+0xd338] List(19) [0, 0x8, 0x7, 0x1, "Akc", 0x3, "Dkc", 0x2, "UKd", 0x5, "eRd", 0x1, "gSd", 0x6, "hCd", 0x4, "uRd", 0x7, Null]
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12392:[pp+0xd340] Map<String, (dynamic this, Hta) => Nca>(0) {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12393:}
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12394:[pp+0xd348] String: "/splash"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12395:[pp+0xd350] Obj!dX@4fc3d1 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12396:  Super!_Enum : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12397:    off_8: int(0x0),
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12398:    off_10: "system"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12399:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12400:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12401:[pp+0xd358] List<RG>(1) [Obj!RG@4e2881]
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12402:[pp+0xd360] Obj!GGa@4f8561 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12403:  Super!_Enum : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12404:    off_8: int(0x2),
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12749:  off_28_Obj!BF@500ac1
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12750:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12751:[pp+0xda80] Field <gia.dpb>: static late (offset: 0xa40)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12752:[pp+0xda88] IMM: double(328) from 0x4074800000000000
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12753:[pp+0xda90] IMM: double(128) from 0x4060000000000000
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12754:[pp+0xda98] IMM: double(64) from 0x4050000000000000
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12755:[pp+0xdaa0] Obj!dga@4df821 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12756:  off_8: double(64),
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12757:  off_10: double(96),
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12758:  off_18: double(64),
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12759:  off_20: double(12)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12760:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12761:[pp+0xdaa8] Field <gia._Vmd@454451017>: late final (offset: 0x54)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12762:[pp+0xdab0] String: "Paragraph::paint"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12763:[pp+0xdab8] IMM: 0x0
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12764:[pp+0xdac0] List<zF>(2) [Obj!zF@500ba1, Obj!zF@500bc1]
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12907:  Super!_Enum : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12908:    off_8: int(0x2),
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12909:    off_10: "cover"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12910:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12911:}
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12912:[pp+0xddc0] String: "assets/images/splash.jpg"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12913:[pp+0xddc8] List(7) [0, 0x3, 0x1, 0x2, "ZMc", 0x2, Null]
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12914:[pp+0xddd0] TypeArguments: <Bw>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12915:[pp+0xddd8] AnonymousClosure: (0x7136e0), in [zHk] ZVa::<anonymous closure> (0x70d3c8)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12916:[pp+0xdde0] TypeArguments: <Xta>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12917:[pp+0xdde8] Obj!la@5014f1 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12918:  off_8: int(0x3d0900)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12919:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12920:[pp+0xddf0] Obj!la@5014e1 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12921:  off_8: int(0xc3500)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12922:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12976:    off_8: int(0x0),
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12977:    off_10: "rectangle"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12978:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12979:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12980:[pp+0xde68] String: "重试"
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12981:[pp+0xde70] String: "跳过"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12982:[pp+0xde78] Obj!tfa@4e0e21 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12983:  off_8: int(0x0),
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12984:  off_10: int(0x0)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12985:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12986:[pp+0xde80] List(15) [0, 0x6, 0x5, 0x1, "Kn", 0x2, "LKc", 0x4, "Wic", 0x5, "XRb", 0x1, "zsb", 0x3, Null]
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12987:[pp+0xde88] AnonymousClosure: (0x70e4a0), in [zHk] ZVa::<anonymous closure> (0x70d3c8)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12988:[pp+0xde90] List(9) [0, 0x3, 0x2, 0x1, "Wic", 0x2, "qyc", 0x1, Null]
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12989:[pp+0xde98] Double: 28
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12990:[pp+0xdea0] Double: 17
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:12991:[pp+0xdea8] Obj!ufa@4e0d61 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13266:[pp+0xe4b8] String: "productID"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13267:[pp+0xe4c0] String: "vipLevel"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13268:[pp+0xe4c8] String: "productName"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13269:[pp+0xe4d0] String: "alias"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13270:[pp+0xe4d8] String: "desc"
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13271:[pp+0xe4e0] String: "duration"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13272:[pp+0xe4e8] String: "bgImg"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13273:[pp+0xe4f0] String: "originalPrice"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13274:[pp+0xe4f8] String: "discountedPrice"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13275:[pp+0xe500] String: "prepaidPrice"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13276:[pp+0xe508] String: "productType"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13277:[pp+0xe510] String: "sort"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13278:[pp+0xe518] String: "status"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13279:[pp+0xe520] String: "unitPriceDisplay"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13280:[pp+0xe528] String: "actionDesc"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13281:[pp+0xe530] String: "privilegeDesc"
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13282:[pp+0xe538] String: "showCountdownTime"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13283:[pp+0xe540] String: "isAmountPay"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13284:[pp+0xe548] String: "updatedAt"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13285:[pp+0xe550] String: "createdAt"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13286:[pp+0xe558] String: "giveCoin"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13287:[pp+0xe560] String: "giveGameCoin"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13288:[pp+0xe568] String: "louFengUnlockTimes"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13289:[pp+0xe570] String: "goldVideoFreeDay"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13290:[pp+0xe578] String: "details"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13291:[pp+0xe580] String: "louFengDiscount"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13292:[pp+0xe588] String: "loufengBookDiscount"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13716:[pp+0xf0f8] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13717:[pp+0xf100] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13718:[pp+0xf108] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13719:[pp+0xf110] AnonymousClosure: static (0x3b5c10), in [Qnk] ::WFi (0x3b5b34)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13720:[pp+0xf118] String: "The request took longer than "
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13721:[pp+0xf120] String: " to receive data. It was aborted. To get rid of this exception, try raising the RequestOptions.receiveTimeout above the duration of "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13722:[pp+0xf128] String: " or improve the response time of the server."
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13723:[pp+0xf130] Obj!cP@4fd191 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13724:  Super!_Enum : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13725:    off_8: int(0x2),
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13726:    off_10: "receiveTimeout"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13727:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13728:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13729:[pp+0xf138] AnonymousClosure: (0x3b095c), of [Knk] nP
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13730:[pp+0xf140] TypeArguments: <List<String>>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13731:[pp+0xf148] AnonymousClosure: static (0x3b08c4), of [Vnk] 
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13792:[pp+0xf330] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13793:[pp+0xf338] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13794:[pp+0xf340] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13795:[pp+0xf348] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13796:[pp+0xf350] AnonymousClosure: (0x3be884), of [dart:_http] _Lo
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13797:[pp+0xf358] String: " to send data. It was aborted. To get rid of this exception, try raising the RequestOptions.sendTimeout above the duration of "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13798:[pp+0xf360] Obj!cP@4fd1d1 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13799:  Super!_Enum : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13800:    off_8: int(0x1),
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13801:    off_10: "sendTimeout"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13802:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13803:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13804:[pp+0xf368] List(7) [0, 0x4, 0x1, 0x3, "Dac", 0x3, Null]
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13805:[pp+0xf370] String: "transfer-encoding"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13806:[pp+0xf378] SubtypeTestCache
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13807:[pp+0xf380] Type: Iterable
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13832:[pp+0xf448] List(7) [0, 0x2, 0x1, 0x1, "Tn", 0x1, Null]
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13833:[pp+0xf450] String: "Invalid HTTP header field name: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13834:[pp+0xf458] List<bool>(256) [false, false, false, false, false, false, false, false, false, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false,
+ false, false, true, false, true, false, false, false, false, false, true, true, false, false, true, false, false, true, false, false, false, false, false, false, false, false, false, false, true, true, true, true, true, true, true, false, false, false, false, false, false, false, false, false, fals
+e, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, true, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false,
+ false, false, false, false, false, true, false, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, 
+false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false,
+ false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false
+, false, false, false, false, false, false, false, false, false]
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13835:[pp+0xf460] String: "HTTP headers are not mutable"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13836:[pp+0xf468] String: "The request connection took longer than "
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13837:[pp+0xf470] String: " and it was aborted. To get rid of this exception, try raising the RequestOptions.connectTimeout above the duration of "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13838:[pp+0xf478] Obj!cP@4fd1b1 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13839:  Super!_Enum : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13840:    off_8: int(0x0),
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13841:    off_10: "connectionTimeout"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13842:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13843:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13844:[pp+0xf480] String: "HEAD"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13845:[pp+0xf488] String: "POST"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13846:[pp+0xf490] TypeArguments: <X0, Y0>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:13847:[pp+0xf498] TypeArguments: <Y1, Y0, Y1>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16916:[pp+0x14fd8] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16917:[pp+0x14fe0] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16918:[pp+0x14fe8] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16919:[pp+0x14ff0] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16920:[pp+0x14ff8] String: "appStoreCode"
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16921:[pp+0x15000] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16922:[pp+0x15008] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16923:[pp+0x15010] String: "lfCheatGuide"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16924:[pp+0x15018] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16925:[pp+0x15020] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16926:[pp+0x15028] String: "videoDiscountExpiration"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16927:[pp+0x15030] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16928:[pp+0x15038] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16929:[pp+0x15040] String: "videoFreeExpiration"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16930:[pp+0x15048] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16931:[pp+0x15050] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16944:[pp+0x150b8] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16945:[pp+0x150c0] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16946:[pp+0x150c8] String: "loufengBookDiscountExpiration"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16947:[pp+0x150d0] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16948:[pp+0x150d8] String: ""
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16949:[pp+0x150e0] String: "countdownSec"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16950:[pp+0x150e8] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16951:[pp+0x150f0] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16952:[pp+0x150f8] String: "whoringCard"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16953:[pp+0x15100] String: "detailInfo"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16954:[pp+0x15108] IMM: 0x1440ac83bf8
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16955:[pp+0x15110] UnlinkedCall: String: "hasWhoringCard"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16956:[pp+0x15120] IMM: 0x1440ac83bf8
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16957:[pp+0x15128] UnlinkedCall: Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16958:[pp+0x15138] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:16959:[pp+0x15140] TypeArguments: <uQa>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:18107:    off_10: "fitHeight"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:18108:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:18109:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:18110:[pp+0x16a18] String: "assets/images/top_discount.png"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:18111:[pp+0x16a20] List(9) [0, 0x4, 0x2, 0x2, "Kn", 0x2, "ZMc", 0x3, Null]
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:18112:[pp+0x16a28] String: "特惠倒计时"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:18113:[pp+0x16a30] Double: 218
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:18114:[pp+0x16a38] Double: 23
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:18115:[pp+0x16a40] Obj!Pfa@4fb731 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:18116:  Super!_Enum : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:18117:    off_8: int(0x0),
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:18118:    off_10: "fill"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:18119:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:18120:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:18121:[pp+0x16a48] String: "assets/images/vip_right.png"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:18122:[pp+0x16a50] List(11) [0, 0x5, 0x3, 0x2, "Kn", 0x2, "XRb", 0x3, "ZMc", 0x4, Null]
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19234:  "uvvt": "application/vnd.dece.ttml+xml",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19235:  "uvx": "application/vnd.dece.unspecified",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19236:  "uvvx": "application/vnd.dece.unspecified",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19237:  "uvz": "application/vnd.dece.zip",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19238:  "uvvz": "application/vnd.dece.zip",
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19239:  "fe_launch": "application/vnd.denovo.fcselayout-link",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19240:  "dna": "application/vnd.dna",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19241:  "mlp": "application/vnd.dolby.mlp",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19242:  "dpg": "application/vnd.dpgraph",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19243:  "dfac": "application/vnd.dreamfactory",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19244:  "kpxx": "application/vnd.ds-keypoint",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19245:  "ait": "application/vnd.dvb.ait",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19246:  "svc": "application/vnd.dvb.service",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19247:  "geo": "application/vnd.dynageo",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19248:  "mag": "application/vnd.ecowin.chart",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19249:  "nml": "application/vnd.enliven",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19266:  "book": "application/vnd.framemaker",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19267:  "frame": "application/vnd.framemaker",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19268:  "maker": "application/vnd.framemaker",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19269:  "fnc": "application/vnd.frogans.fnc",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19270:  "ltf": "application/vnd.frogans.ltf",
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19271:  "fsc": "application/vnd.fsc.weblaunch",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19272:  "oas": "application/vnd.fujitsu.oasys",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19273:  "oa2": "application/vnd.fujitsu.oasys2",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19274:  "oa3": "application/vnd.fujitsu.oasys3",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19275:  "fg5": "application/vnd.fujitsu.oasysgp",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19276:  "bh2": "application/vnd.fujitsu.oasysprs",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19277:  "ddd": "application/vnd.fujixerox.ddd",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19278:  "xdw": "application/vnd.fujixerox.docuworks",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19279:  "xbd": "application/vnd.fujixerox.docuworks.binder",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19280:  "fzs": "application/vnd.fuzzysheet",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19281:  "txd": "application/vnd.genomatix.tuxedo",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19646:  "pfa": "application/x-font-type1",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19647:  "afm": "application/x-font-type1",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19648:  "pfb": "application/x-font-type1",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19649:  "pfm": "application/x-font-type1",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19650:  "arc": "application/x-freearc",
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19651:  "spl": "application/x-futuresplash",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19652:  "gca": "application/x-gca-compressed",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19653:  "ulx": "application/x-glulx",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19654:  "gnumeric": "application/x-gnumeric",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19655:  "gramps": "application/x-gramps-xml",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19656:  "gtar": "application/x-gtar",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19657:  "hdf": "application/x-hdf",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19658:  "install": "application/x-install-instructions",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19659:  "iso": "application/x-iso9660-image",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19660:  "jnlp": "application/x-java-jnlp-file",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:19661:  "latex": "application/x-latex",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23773:[pp+0x1c828] String: "sectionId"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23774:[pp+0x1c830] AnonymousClosure: (0x4d3558), of [YGk] _PWa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23775:[pp+0x1c838] String: "/vid/info"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23776:[pp+0x1c840] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23777:[pp+0x1c848] String: ""
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23778:[pp+0x1c850] String: "LaunchMode."
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23779:[pp+0x1c858] TypeArguments: <KWa>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23780:[pp+0x1c860] AnonymousClosure: (0x7008ec), of [iEk] MQa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23781:[pp+0x1c868] AnonymousClosure: (0x6248b0), of [WDk] jQa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23782:[pp+0x1c870] AnonymousClosure: (0x6247ec), of [WDk] jQa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23783:[pp+0x1c878] String: "isHave"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23784:[pp+0x1c880] AnonymousClosure: (0x70ed1c), of [VDk] iQa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23785:[pp+0x1c888] Type: fQa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23786:[pp+0x1c890] AnonymousClosure: (0x4dc320), of [BDk] IPa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23787:[pp+0x1c898] AnonymousClosure: (0x510de0), of [ADk] GPa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23788:[pp+0x1c8a0] String: "fromUid"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23936:[pp+0x1cc80] String: ", worksTotal: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23937:[pp+0x1cc88] String: ", loufengBookDiscountExpiration: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23938:[pp+0x1cc90] String: ", downloadCount: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23939:[pp+0x1cc98] String: ", aiUndressCount: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23940:[pp+0x1cca0] String: ", whoringCardClass: "
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23941:[pp+0x1cca8] String: "}, countdownSec: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23942:[pp+0x1ccb0] String: "uservideoFreeExpiration"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23943:[pp+0x1ccb8] TypeArguments: <mM?>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23944:[pp+0x1ccc0] String: "maxWidth"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23945:[pp+0x1ccc8] String: "maxHeight"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23946:[pp+0x1ccd0] String: "cameraDevice"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23947:[pp+0x1ccd8] String: "requestFullMetadata"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23948:[pp+0x1cce0] Obj!MethodChannel@4deb11 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23949:  off_8: "plugins.flutter.io/image_picker",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23950:  off_c_Obj!Wma@4dedb1
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:23951:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24283:[pp+0x1d708] String: "enableJavaScript"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24284:[pp+0x1d710] String: "enableDomStorage"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24285:[pp+0x1d718] String: "universalLinksOnly"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24286:[pp+0x1d720] String: "headers"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24287:[pp+0x1d728] Obj!MethodChannel@4deb51 : {
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24288:  off_8: "plugins.flutter.io/url_launcher",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24289:  off_c_Obj!Wma@4dedb1
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24290:}
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24291:[pp+0x1d730] String: "launch"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24292:[pp+0x1d738] AnonymousClosure: (0x85eb24), of [jQk] sjb
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24293:[pp+0x1d740] String: "PreferredLaunchMode."
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24294:[pp+0x1d748] String: "ImageSource."
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24295:[pp+0x1d750] String: "CameraDevice."
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24296:[pp+0x1d758] String: "flutter."
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24297:[pp+0x1d760] Field <ohb.Bbg>: late final (offset: 0xc)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24298:[pp+0x1d768] AnonymousClosure: (0x85e4b8), of [QOk] ohb
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24299:[pp+0x1d770] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24300:[pp+0x1d778] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24301:[pp+0x1d780] String: "VGhpcyBpcyB0aGUgcHJlZml4IGZvciBhIGxpc3Qu!"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24302:[pp+0x1d788] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24303:[pp+0x1d790] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24504:[pp+0x1dda8] String: ", updateTime: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24505:[pp+0x1ddb0] Type: yYa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24506:[pp+0x1ddb8] String: "No Activity found to handle intent { "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24507:[pp+0x1ddc0] String: " }"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24508:[pp+0x1ddc8] String: "ACTIVITY_NOT_FOUND"
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24509:[pp+0x1ddd0] String: "dev.flutter.pigeon.url_launcher_android.UrlLauncherApi.launchUrl"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24510:[pp+0x1ddd8] Obj!_WIa@4dede1 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24511:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24512:[pp+0x1dde0] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24513:[pp+0x1dde8] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24514:[pp+0x1ddf0] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24515:[pp+0x1ddf8] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24516:[pp+0x1de00] String: "Unable to establish connection on channel: \""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24517:[pp+0x1de08] String: "channel-error"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24518:[pp+0x1de10] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24519:[pp+0x1de18] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24520:[pp+0x1de20] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24521:[pp+0x1de28] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24522:[pp+0x1de30] String: "null-error"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24523:[pp+0x1de38] String: "Host platform returned null value for non-null return value."
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24524:[pp+0x1de40] String: "dev.flutter.pigeon.url_launcher_android.UrlLauncherApi.openUrlInApp"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24525:[pp+0x1de48] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24526:[pp+0x1de50] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24527:[pp+0x1de58] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24528:[pp+0x1de60] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24529:[pp+0x1de68] String: "dev.flutter.pigeon.image_picker_android.ImagePickerApi.pickImages"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24530:[pp+0x1de70] Obj!_WIa@4dee01 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24531:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24532:[pp+0x1de78] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24533:[pp+0x1de80] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24534:[pp+0x1de88] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24788:[pp+0x1e288] String: "maxCacheFileSize"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24789:[pp+0x1e290] String: "showNotification"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24790:[pp+0x1e298] String: "author"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24791:[pp+0x1e2a0] String: "imageUrl"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24792:[pp+0x1e2a8] String: "notificationChannelName"
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24793:[pp+0x1e2b0] String: "overriddenDuration"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24794:[pp+0x1e2b8] String: "activityName"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24795:[pp+0x1e2c0] String: "formatHint"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24796:[pp+0x1e2c8] String: "ss"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24797:[pp+0x1e2d0] String: "hls"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24798:[pp+0x1e2d8] String: "dash"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24799:[pp+0x1e2e0] String: "cacheKey"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24800:[pp+0x1e2e8] String: "licenseUrl"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24801:[pp+0x1e2f0] String: "certificateUrl"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24802:[pp+0x1e2f8] String: "drmHeaders"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24803:[pp+0x1e300] String: "clearKey"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24848:[pp+0x1e3e8] TypeArguments: <CK>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24849:[pp+0x1e3f0] AnonymousClosure: (0x8568e0), of [amk] EK
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24850:[pp+0x1e3f8] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24851:[pp+0x1e400] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24852:[pp+0x1e408] String: "#EXT-X-STREAM-INF"
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24853:[pp+0x1e410] String: "#EXT-X-TARGETDURATION"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24854:[pp+0x1e418] String: "#EXT-X-MEDIA-SEQUENCE"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24855:[pp+0x1e420] String: "#EXTINF"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24856:[pp+0x1e428] String: "#EXT-X-KEY"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24857:[pp+0x1e430] String: "#EXT-X-BYTERANGE"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24858:[pp+0x1e438] String: "#EXT-X-DISCONTINUITY"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24859:[pp+0x1e440] String: "#EXT-X-DISCONTINUITY-SEQUENCE"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24860:[pp+0x1e448] String: "#EXT-X-ENDLIST"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24861:[pp+0x1e450] String: "Input does not start with the #EXTM3U header."
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24862:[pp+0x1e458] Obj!FormatException@4f6221 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24863:  off_8: "extraLines doesn\'t have valid tag"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24874:[pp+0x1e4a8] String: "#EXT-X-START"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24875:[pp+0x1e4b0] String: "TIME-OFFSET=(-\?[\\d\\.]+)\\b"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24876:[pp+0x1e4b8] String: "#EXT-X-MAP"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24877:[pp+0x1e4c0] String: "URI=\"(.+\?)\""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24878:[pp+0x1e4c8] String: "BYTERANGE=\"(\\d+(\?:@\\d+)\?)\\b\""
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24879:[pp+0x1e4d0] String: "#EXT-X-TARGETDURATION:(\\d+)\\b"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24880:[pp+0x1e4d8] List(7) [0, 0x2, 0x1, 0x1, "Qob", 0x1, Null]
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24881:[pp+0x1e4e0] String: "#EXT-X-MEDIA-SEQUENCE:(\\d+)\\b"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24882:[pp+0x1e4e8] String: "#EXT-X-VERSION"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24883:[pp+0x1e4f0] String: "#EXT-X-VERSION:(\\d+)\\b"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24884:[pp+0x1e4f8] String: "#EXT-X-DEFINE"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24885:[pp+0x1e500] String: "IMPORT=\"(.+\?)\""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24886:[pp+0x1e508] String: "NAME=\"(.+\?)\""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24887:[pp+0x1e510] String: "VALUE=\"(.+\?)\""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24888:[pp+0x1e518] String: "#EXTINF:([\\d\\.]+)\\b"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:24889:[pp+0x1e520] String: "#EXTINF:[\\d\\.]+\\b,(.+)"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:25277:[pp+0x1ee10] String: "compressWithList"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:25278:[pp+0x1ee18] AnonymousClosure: (0x33fa9c), of [lnk] qM
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:25279:[pp+0x1ee20] String: "MissingPlatformDirectoryException("
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:25280:[pp+0x1ee28] List<int>(64) [0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5, 0xd807aa98, 0x12835b01, 0x243185be, 0x550c7dc3, 0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174, 0xe49b69c1, 0xefb
+e4786, 0xfc19dc6, 0x240ca1cc, 0x2de92c6f, 0x4a7484aa, 0x5cb0a9dc, 0x76f988da, 0x983e5152, 0xa831c66d, 0xb00327c8, 0xbf597fc7, 0xc6e00bf3, 0xd5a79147, 0x6ca6351, 0x14292967, 0x27b70a85, 0x2e1b2138, 0x4d2c6dfc, 0x53380d13, 0x650a7354, 0x766a0abb, 0x81c2c92e, 0x92722c85, 0xa2bfe8a1, 0xa81a664b, 0xc24b8
+b70, 0xc76c51a3, 0xd192e819, 0xd6990624, 0xf40e3585, 0x106aa070, 0x19a4c116, 0x1e376c08, 0x2748774c, 0x34b0bcb5, 0x391c0cb3, 0x4ed8aa4a, 0x5b9cca4f, 0x682e6ff3, 0x748f82ee, 0x78a5636f, 0x84c87814, 0x8cc70208, 0x90befffa, 0xa4506ceb, 0xbef9a3f7, 0xc67178f2]
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:25281:[pp+0x1ee30] IMM: 0x0
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:25282:[pp+0x1ee38] String: "VideoPlayerValue(duration: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:25283:[pp+0x1ee40] String: ", size: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:25284:[pp+0x1ee48] String: ", position: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:25285:[pp+0x1ee50] String: ", absolutePosition: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:25286:[pp+0x1ee58] String: ", buffered: ["
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:25287:[pp+0x1ee60] String: "], isPlaying: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:25288:[pp+0x1ee68] String: ", isLooping: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:25289:[pp+0x1ee70] String: ", isBuffering: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:25290:[pp+0x1ee78] String: ", volume: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:25291:[pp+0x1ee80] String: ", aspectRatioIOS: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:25292:[pp+0x1ee88] String: ", errorDescription: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:28962:[pp+0x24fd8] String: "/mine/zhangdan"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:28963:[pp+0x24fe0] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:28964:[pp+0x24fe8] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:28965:[pp+0x24ff0] String: "expenditure"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:28966:[pp+0x24ff8] Null
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:28967:[pp+0x25000] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:28968:[pp+0x25008] TypeArguments: <POa>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:28969:[pp+0x25010] AnonymousClosure: (0x512e5c), of [oDk] uPa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:28970:[pp+0x25018] IMM: 0x1440ac83bf8
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:28971:[pp+0x25020] UnlinkedCall: Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:28972:[pp+0x25030] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:28973:[pp+0x25038] String: "haxNextMonth"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:28974:[pp+0x25040] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:28975:[pp+0x25048] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:28976:[pp+0x25050] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:28977:[pp+0x25058] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29425:[pp+0x25958] String: "添加视频"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29426:[pp+0x25960] AnonymousClosure: (0x617160), of [qDk] _QRa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29427:[pp+0x25968] IMM: 0x1440ac83bf8
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29428:[pp+0x25970] UnlinkedCall: 0x293bf8 - SwitchableCallMissStub
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29429:[pp+0x25980] UnlinkedCall: Function: [dart:ui] Shader::Shader._ (0x8c394c)
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29430:[pp+0x25990] String: "getVideoDuration"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29431:[pp+0x25998] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29432:[pp+0x259a0] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29433:[pp+0x259a8] String: "用戶視頻文件損壞或格式錯誤"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29434:[pp+0x259b0] String: "weixin"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29435:[pp+0x259b8] String: "qq"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29436:[pp+0x259c0] String: "不能選擇微信或QQ內視頻"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29437:[pp+0x259c8] String: "视频大于300M!"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29438:[pp+0x259d0] Function: [dart:ui] Shader::Shader._ (0x8c394c)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29439:[pp+0x259d8] TypeArguments: <Uint8List?>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29440:[pp+0x259e0] String: "format"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29810:  "f90": "text/x-fortran",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29811:  "fbs": "image/vnd.fastbidsheet",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29812:  "fcdt": "application/vnd.adobe.formscentral.fcdt",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29813:  "fcs": "application/vnd.isac.fcs",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29814:  "fdf": "application/vnd.fdf",
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29815:  "fe_launch": "application/vnd.denovo.fcselayout-link",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29816:  "fg5": "application/vnd.fujitsu.oasysgp",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29817:  "fgd": "application/x-director",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29818:  "fh": "image/x-freehand",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29819:  "fh4": "image/x-freehand",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29820:  "fh5": "image/x-freehand",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29821:  "fh7": "image/x-freehand",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29822:  "fhc": "image/x-freehand",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29823:  "fig": "application/x-xfig",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29824:  "flac": "audio/x-flac",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29825:  "flc": "video/flc",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29832:  "fm": "application/vnd.framemaker",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29833:  "fnc": "application/vnd.frogans.fnc",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29834:  "for": "text/x-fortran",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29835:  "fpx": "image/vnd.fpx",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29836:  "frame": "application/vnd.framemaker",
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29837:  "fsc": "application/vnd.fsc.weblaunch",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29838:  "fst": "image/vnd.fst",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29839:  "ftc": "application/vnd.fluxtime.clip",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29840:  "fti": "application/vnd.anser-web-funds-transfer-initiation",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29841:  "fvi": "video/isivideo",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29842:  "fvt": "video/vnd.fvt",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29843:  "fxp": "application/vnd.adobe.fxp",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29844:  "fxpl": "application/vnd.adobe.fxp",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29845:  "fzs": "application/vnd.fuzzysheet",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29846:  "g2w": "application/vnd.geoplan",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:29847:  "g3": "image/g3fax",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30350:  "snd": "audio/basic",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30351:  "snf": "application/x-font-snf",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30352:  "so": "application/octet-stream",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30353:  "spc": "application/x-pkcs7-certificates",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30354:  "spf": "application/vnd.yamaha.smaf-phrase",
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30355:  "spl": "application/x-futuresplash",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30356:  "spot": "text/vnd.in3d.spot",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30357:  "spp": "application/scvp-vp-response",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30358:  "spq": "application/scvp-vp-request",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30359:  "spreadsheets": "application/vnd.google-apps.spreadsheet",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30360:  "spx": "audio/ogg",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30361:  "sql": "application/x-sql",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30362:  "src": "application/x-wais-source",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30363:  "srt": "application/x-subrip",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30364:  "sru": "application/sru+xml",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30365:  "srx": "application/sparql-results+xml",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30794:  off_c: "立即升级",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30795:  off_14_Obj!EH@4eebc1
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30796:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30797:[pp+0x26070] AnonymousClosure: (0x605204), of [sCk] _PNa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30798:[pp+0x26078] Obj!vBa@4f4041 : {
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30799:  off_c: "跳过",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30800:  off_14_Obj!EH@4eec31
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30801:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30802:[pp+0x26080] AnonymousClosure: (0x607d28), of [sCk] _PNa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30803:[pp+0x26088] Obj!vBa@4f3ff1 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30804:  off_c: "更新",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30805:  off_14_Obj!EH@4eebc1
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30806:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30807:[pp+0x26090] AnonymousClosure: (0x605204), of [sCk] _PNa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30808:[pp+0x26098] Function: [dart:ui] Shader::Shader._ (0x8c394c)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:30809:[pp+0x260a0] AnonymousClosure: (0x607bfc), of [sCk] _PNa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:31260:[pp+0x26ad0] String: ", showNotification: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:31261:[pp+0x26ad8] String: ", title: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:31262:[pp+0x26ae0] String: ", author: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:31263:[pp+0x26ae8] String: "VideoFormat."
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:31264:[pp+0x26af0] Type: fL
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:31265:[pp+0x26af8] String: "DurationRange(start: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:31266:[pp+0x26b00] String: ", end: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:31267:[pp+0x26b08] Type: dL
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:31268:[pp+0x26b10] String: "BetterPlayerSubtitle{index: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:31269:[pp+0x26b18] String: ", start: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:31270:[pp+0x26b20] String: ", texts: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:31271:[pp+0x26b28] String: "BetterPlayerSubtitlesSourceType."
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:31272:[pp+0x26b30] String: "BetterPlayerVideoFormat."
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:31273:[pp+0x26b38] String: "BetterPlayerDataSourceType."
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:31274:[pp+0x26b40] String: "unknown source"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:31275:[pp+0x26b48] Type: yhb
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:35137:[pp+0x2c328] AnonymousClosure: (0x5ef924), in [Bgk] oJ::<anonymous closure> (0x5ef898)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:35138:[pp+0x2c330] String: "zstd"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:35139:[pp+0x2c338] IMM: double(7.182221976795547e+158) from 0x60ea27eeadc0b5d6
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:35140:[pp+0x2c340] IMM: double(-20539559630059.31) from 0xc2b2ae3d27d4eb4f
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:35141:[pp+0x2c348] IMM: double(1.1033421853676266e+163) from 0x61c8864e7a143579
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:35142:[pp+0x2c350] String: "Skippable frame is truncated"
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:35143:[pp+0x2c358] String: "Skippable frame header is truncated"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:35144:[pp+0x2c360] String: "Frame needs dictionary "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:35145:[pp+0x2c368] String: "Not a zstd frame"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:35146:[pp+0x2c370] String: "Trailing bytes are not a frame"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:35147:[pp+0x2c378] String: "No frame: the input is empty"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:35148:[pp+0x2c380] Field <::.Eig>: static late final (offset: 0xc1c)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:35149:[pp+0x2c388] String: "Content checksum is truncated"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:35150:[pp+0x2c390] String: "Block is truncated"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:35151:[pp+0x2c398] String: "Block of "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:35152:[pp+0x2c3a0] String: " bytes is above the "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:35153:[pp+0x2c3a8] String: " its frame allows"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36072:[pp+0x2d7a8] Type: uLa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36073:[pp+0x2d7b0] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36074:[pp+0x2d7b8] String: "Efc"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36075:[pp+0x2d7c0] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36076:[pp+0x2d7c8] String: "Efc"
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36077:[pp+0x2d7d0] String: "maxDuration"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36078:[pp+0x2d7d8] String: "pickVideo"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36079:[pp+0x2d7e0] AnonymousClosure: (0x859568), of [Gyk] YIa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36080:[pp+0x2d7e8] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36081:[pp+0x2d7f0] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36082:[pp+0x2d7f8] TypeArguments: <List?>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36083:[pp+0x2d800] String: "pickMultiImage"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36084:[pp+0x2d808] String: "MediaSelectionOptions(imageSelectionOptions: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36085:[pp+0x2d810] Type: RIa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36086:[pp+0x2d818] String: "CacheRetrievalResult(type: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36087:[pp+0x2d820] String: ", error: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36088:[pp+0x2d828] String: ", paths: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36089:[pp+0x2d830] Type: VIa
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36090:[pp+0x2d838] String: "VideoSelectionOptions(maxDurationSeconds: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36091:[pp+0x2d840] Type: SIa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36092:[pp+0x2d848] String: "CacheRetrievalError(code: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36093:[pp+0x2d850] String: ", message: "
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36094:[pp+0x2d858] Type: UIa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36095:[pp+0x2d860] String: "CacheRetrievalType."
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36096:[pp+0x2d868] String: "RenderingStrategy."
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36097:[pp+0x2d870] String: "SvgAssetLoader("
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36098:[pp+0x2d878] String: "<<EMPTY>>"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36099:[pp+0x2d880] Type: Stream<C1X0>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36100:[pp+0x2d888] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36544:[pp+0x2e370] IMM: double(1400) from 0x4095e00000000000
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36545:[pp+0x2e378] List(7) [0, 0x8, 0x1, 0x7, "Tmf", 0x7, Null]
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36546:[pp+0x2e380] Double: -inf
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36547:[pp+0x2e388] IMM: double(0.135) from 0x3fc147ae147ae148
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36548:[pp+0x2e390] List(7) [0, 0x5, 0x1, 0x4, "Tmf", 0x4, Null]
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36549:[pp+0x2e398] IMM: double(5000) from 0x40b3880000000000
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36550:[pp+0x2e3a0] AnonymousClosure: (0x83aa0c), of [psk] qha
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36551:[pp+0x2e3a8] IMM: double(12.33288287465668) from 0x4028aa6f9fc8190a
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36552:[pp+0x2e3b0] String: "ScrollDecelerationRate."
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36553:[pp+0x2e3b8] TypeArguments: <Sya>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36554:[pp+0x2e3c0] Obj!Wya@4de4d1 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36555:  Super!osa : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36556:    off_8_Obj!Vya@4de4e1
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36557:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36558:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:36559:[pp+0x2e3c8] AnonymousClosure: (0x8612d8), of [Fuk] OP
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:38900:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:38901:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:38902:[pp+0x31de0] AnonymousClosure: (0x500774), of [JEk] _cSa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:38903:[pp+0x31de8] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:38904:[pp+0x31df0] String: "value"
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:38905:[pp+0x31df8] String: "视频时长必须15秒以上，图片数量至少3张哦～\n发帖时请找对适合板块发帖！板块乱发/文不对题/灌水等将不会通过审核，多次故意严重违规将封号！标题请把地区/大致内容等描述清楚！不要乱写几个字"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:38906:[pp+0x31e00] AnonymousClosure: (0x5005e0), of [rDk] _SRa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:38907:[pp+0x31e08] Function: [dart:ui] Shader::Shader._ (0x8c394c)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:38908:[pp+0x31e10] TypeArguments: <ARa>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:38909:[pp+0x31e18] TypeArguments: <vRa>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:38910:[pp+0x31e20] Obj!zF@500bc1 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:38911:  Super!_Enum : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:38912:    off_8: int(0x1),
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:38913:    off_10: "stroke"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:38914:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:38915:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:39148:[pp+0x32370] String: "socketexception"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:39149:[pp+0x32378] String: "failed host lookup"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:39150:[pp+0x32380] String: "network is unreachable"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:39151:[pp+0x32388] String: "#EXT-X-VERSION:3"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:39152:[pp+0x32390] String: "#EXT-X-MEDIA-SEQUENCE:"
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:39153:[pp+0x32398] String: "#EXT-X-TARGETDURATION:"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:39154:[pp+0x323a0] String: "0X"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:39155:[pp+0x323a8] String: ",IV="
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:39156:[pp+0x323b0] String: "#EXT-X-KEY:METHOD="
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:39157:[pp+0x323b8] String: ",URI=\""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:39158:[pp+0x323c0] String: "#EXTINF:"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:39159:[pp+0x323c8] List(9) [0, 0x4, 0x2, 0x2, "Tnb", 0x3, "iUb", 0x2, Null]
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:39160:[pp+0x323d0] AnonymousClosure: (0x9925ac), of [Fok] _TQ
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:39161:[pp+0x323d8] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:39162:[pp+0x323e0] String: "value"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:39163:[pp+0x323e8] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:41005:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:41006:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:41007:[pp+0x34fe8] TypeArguments: <Ova?, Ova>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:41008:[pp+0x34ff0] AnonymousClosure: (0x6ad6b8), of [ohk] Yva
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:41009:[pp+0x34ff8] Null
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:41010:[pp+0x35000] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:41011:[pp+0x35008] AnonymousClosure: (0x6ad6b8), of [ohk] Yva
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:41012:[pp+0x35010] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:41013:[pp+0x35018] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:41014:[pp+0x35020] TypeArguments: <Ova>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:41015:[pp+0x35028] AnonymousClosure: (0x6ad10c), of [ohk] Qva<X0>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:41016:[pp+0x35030] Obj!_Rva@4f9bb1 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:41017:  Super!_Enum : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:41018:    off_8: int(0x1),
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:41019:    off_10: "add"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:41020:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:65903:[pp+0x38b70] IMM: double(0.02454369260617026) from 0x3f9921fb54442d18
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:65904:[pp+0x38b78] IMM: double(5.340707511102648) from 0x40155ce26e06bfee
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:65905:[pp+0x38b80] IMM: double(-0.02454369260617026) from 0xbf9921fb54442d18
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:65906:[pp+0x38b88] IMM: double(8.63937979737193) from 0x4021475cc9eedf00
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:65907:[pp+0x38b90] IMM: double(2.1) from 0x4000cccccccccccd
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:65908:[pp+0x38b98] IMM: double(0.8250000000000001) from 0x3fea666666666667
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:65909:[pp+0x38ba0] IMM: double(-0.0066) from 0xbf7b089a02752546
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:65910:[pp+0x38ba8] IMM: double(0.675) from 0x3fe599999999999a
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:65911:[pp+0x38bb0] IMM: double(0.30000000000000004) from 0x3fd3333333333334
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:65912:[pp+0x38bb8] IMM: double(0.5249999999999999) from 0x3fe0cccccccccccc
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:65913:[pp+0x38bc0] Field <kaa._zHf@600321118>: late (offset: 0x30)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:65914:[pp+0x38bc8] Field <kaa._xHf@600321118>: late (offset: 0x24)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:65915:[pp+0x38bd0] Field <kaa._Tzc@600321118>: late (offset: 0x28)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:65916:[pp+0x38bd8] Field <kaa._yHf@600321118>: late (offset: 0x2c)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:65917:[pp+0x38be0] Field <kaa._kkf@600321118>: late (offset: 0x20)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:65918:[pp+0x38be8] AnonymousClosure: (0x5bbdc8), of [dart:ui] FragmentProgram
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:67841:[pp+0x3aca0] AnonymousClosure: (0x971a40), of [Nwk] nVa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:67842:[pp+0x3aca8] AnonymousClosure: static (0x971b0c), of [OHk] CWa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:67843:[pp+0x3acb0] String: "dw"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:67844:[pp+0x3acb8] AnonymousClosure: (0x739f28), of [Nwk] nVa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:67845:[pp+0x3acc0] TypeArguments: <bPa>
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:67846:[pp+0x3acc8] String: "/vip/tiroCountdown"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:67847:[pp+0x3acd0] TypeArguments: <Function>
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:67848:[pp+0x3acd8] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:67849:[pp+0x3ace0] String: ""
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:67850:[pp+0x3ace8] String: "PSCardcountdownSec"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:67851:[pp+0x3acf0] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:67852:[pp+0x3acf8] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:67853:[pp+0x3ad00] String: "PSCardRemPrice"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:67854:[pp+0x3ad08] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:67855:[pp+0x3ad10] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:67856:[pp+0x3ad18] Type: hQa?
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:67857:[pp+0x3ad20] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:67858:[pp+0x3ad28] String: ""
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:67859:[pp+0x3ad30] AnonymousClosure: (0x70f644), of [qIk] yXa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:67860:[pp+0x3ad38] String: "/mine/announce"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:69592:[pp+0x3d1d8] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:69593:[pp+0x3d1e0] Double: 1.3333333333333333
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:69594:[pp+0x3d1e8] Closure: (gr, bw) => double from Function '_zNd@88019562': static. (0x1440ad756dc)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:69595:[pp+0x3d1f0] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:69596:[pp+0x3d1f8] String: "Lkc"
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:69597:[pp+0x3d200] Obj!zH@500081 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:69598:  Super!_Enum : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:69599:    off_8: int(0x1),
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:69600:    off_10: "ideographic"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:69601:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:69602:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:69603:[pp+0x3d208] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:69604:[pp+0x3d210] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:69605:[pp+0x3d218] String: "_DecorationSlot."
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:69606:[pp+0x3d220] Field <_Caa@88019562._bMd@88019562>: late (offset: 0x24)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:69607:[pp+0x3d228] Field <_Caa@88019562._aMd@88019562>: late (offset: 0x20)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74292:[pp+0x44278] AnonymousClosure: (0x640914), of [bHk] oVa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74293:[pp+0x44280] AnonymousClosure: (0x6403e4), of [qHk] _NVa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74294:[pp+0x44288] List(9) [0, 0x6, 0x2, 0x4, "Dpd", 0x5, "Kue", 0x4, Null]
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74295:[pp+0x44290] AnonymousClosure: (0x640834), of [qHk] _NVa
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74296:[pp+0x44298] AnonymousClosure: (0x2c8eb8), of [qHk] _NVa
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74297:[pp+0x442a0] String: "app_launcher"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74298:[pp+0x442a8] String: "actionName"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74299:[pp+0x442b0] Obj!MethodChannel@4dea71 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74300:  off_8: "samples.flutter.io/requestApi",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74301:  off_c_Obj!Wma@4dedb1
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74302:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74303:[pp+0x442b8] String: "changeShortcut"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74304:[pp+0x442c0] String: "assets/images/app_logo_default.png"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74305:[pp+0x442c8] Obj!_LVa@4ddb31 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74306:  off_8: "腾讯视频",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74307:  off_c: "tx",
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74362:[pp+0x443c0] List(9) [0, 0x3, 0x2, 0x1, "HSe", 0x1, "Lrf", 0x2, Null]
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74363:[pp+0x443c8] Field <HKa._tVg@1273107284>: late (offset: 0x20)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74364:[pp+0x443d0] String: "Path::getFillType"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74365:[pp+0x443d8] IMM: 0x0
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74366:[pp+0x443e0] Field <DKa._tVg@1264161341>: late (offset: 0x24)
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74367:[pp+0x443e8] Field <CKa._tVg@1262500008>: late (offset: 0x38)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74368:[pp+0x443f0] Obj!dMa@4ddbb1 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74369:  off_8: int(0x2)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74370:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74371:[pp+0x443f8] IMM: double(0.9999) from 0x3fefff2e48e8a71e
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74372:[pp+0x44400] IMM: double(0.47829) from 0x3fde9c4da9003eea
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74373:[pp+0x44408] Field <TKa._Sld@1233064377>: late final (offset: 0x14)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74374:[pp+0x44410] Field <TKa._Jmf@1233064377>: late final (offset: 0x18)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74375:[pp+0x44418] Field <TKa._zLc@1233064377>: late final (offset: 0xc)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74376:[pp+0x44420] Field <TKa._Wwc@1233064377>: late final (offset: 0x10)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74377:[pp+0x44428] Field <TKa._VXd@1233064377>: late final (offset: 0x1c)
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74899:[pp+0x44fd8] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74900:[pp+0x44fe0] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74901:[pp+0x44fe8] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74902:[pp+0x44ff0] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74903:[pp+0x44ff8] String: " in type cast"
+> D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74904:[pp+0x45000] Obj!xEa@4f8be1 : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74905:  Super!_Enum : {
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74906:    off_8: int(0x1),
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74907:    off_10: "inline"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74908:  }
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74909:}
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74910:[pp+0x45008] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74911:[pp+0x45010] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74912:[pp+0x45018] Null
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74913:[pp+0x45020] String: " in type cast"
+  D:\tmp\DeepSeekHarness\Android_1\blutter_output\pp.txt:74914:[pp+0x45028] List(13) [0, 0x5, 0x4, 0x1, "PGc", 0x3, "QGc", 0x4, "lBc", 0x2, "ntc", 0x1, Null]
+
+
